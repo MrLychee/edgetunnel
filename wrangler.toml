@@ -3,6 +3,9 @@ main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
+# wrangler.toml
+name = 'edgetunnel'
+
 #[[kv_namespaces]]
-#binding = "KV"			#KV绑定名默认不可修改
-#id = "77cec294-5013-445a-bd8c-7ea954ec67a4"				#KV数据库id
+binding = "KV"			#KV绑定名默认不可修改
+id = "77cec294-5013-445a-bd8c-7ea954ec67a4"				#KV数据库id
